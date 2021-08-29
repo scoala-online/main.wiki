@@ -29,7 +29,7 @@ which will produce the following 'header':\
 # Linking your page
 
 1. In order to link your page nicely to the wiki, first go to the *Sidebar* and click on the edit icon.
-![](https://media.discordapp.net/attachments/690269448266973189/881530731556380703/wiki_new_page.png?width=2052&height=1101)
+![](https://media.discordapp.net/attachments/690269448266973189/881531611252920360/wiki_edit_sidebar.png?width=2052&height=860)
 
 2. Find the entry of your page in the *Sidebar*.
 > Or create one yourself if it doesn't already exist.
