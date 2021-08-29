@@ -1,0 +1,26 @@
+## Getting Started
+
+- [Home](https://github.com/scoala-online/main/wiki/)
+- [Setup Guide](https://github.com/scoala-online/main/wiki/Setup-Guide)
+- [Managing the Wiki](https://github.com/scoala-online/main/wiki/Managing-the-Wiki)
+
+## Conventions
+
+- [Comments](https://github.com/scoala-online/main/wiki/Placeholder)
+
+## Endpoints
+
+- [Placeholder](https://github.com/scoala-online/main/wiki/Placeholder)
+
+## Custom Components
+
+- [Placeholder](https://github.com/scoala-online/main/wiki/Placeholder)
+
+## Themes
+
+- [Placeholder](https://github.com/scoala-online/main/wiki/Placeholder)
+
+## Packages Used
+
+1. ### REST API
+2. ### E-Learning App
