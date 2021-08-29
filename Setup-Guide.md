@@ -53,7 +53,7 @@ Additionally, you have to remove any leftover files in **AppData/Roaming/** and 
 > The project may rely on some environment variables in order to work
 
 1. First, clone the repo
-  - Run `git clone https://github.com/scoala-online/demo-project`
+  - Run `git clone https://github.com/scoala-online/main`
   > Or use any preferred software ( *such as GitKraken* ) in order to do this
 
 2. Run `npm install`
