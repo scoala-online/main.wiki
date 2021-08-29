@@ -22,5 +22,6 @@
 
 ## Packages Used
 
-1. ### REST API
-2. ### E-Learning App
+1. ### Global
+2. ### REST API
+3. ### E-Learning App
