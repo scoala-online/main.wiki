@@ -7,9 +7,9 @@
 ## Conventions
 
 1. ### Global
-  - [Comments](https://github.com/scoala-online/main/wiki/Placeholder)
+ - [Comments](https://github.com/scoala-online/main/wiki/Placeholder)
 2. ### REST API
-  - [Service Layer Interface](https://github.com/scoala-online/main/wiki/Service-Layer-interface)
+ - [Service Layer Interface](https://github.com/scoala-online/main/wiki/Service-Layer-interface)
 3. ### E-Learning App
 
 ## Endpoints
@@ -27,6 +27,8 @@
 ## Packages Used
 
 1. ### Global
+ - [NX](https://nx.dev/)
+ - [Git CZ](https://www.npmjs.com/package/git-cz)
 2. ### REST API
   - [Spring Dotenv](https://github.com/paulschwarz/spring-dotenv)
 3. ### E-Learning App
