@@ -1,2 +1,2 @@
-> [**Wiki**](https://github.com/scoala-online/main/wiki) ▸ General ▸ **Environments**
+> [**Wiki**](https://github.com/scoala-online/main/wiki) ▸ Conventions ▸ General ▸ **Environments**
 
