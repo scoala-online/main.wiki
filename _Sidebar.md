@@ -6,8 +6,9 @@
 
 ## Conventions
 
-1. ### Global
+1. ### General
  - [Comments](https://github.com/scoala-online/main/wiki/Placeholder)
+ - [Environments](https://github.com/scoala-online/main/wiki/Environments)
 2. ### REST API
  - [Service Layer Interface](https://github.com/scoala-online/main/wiki/Service-Layer-interface)
 3. ### E-Learning App
