@@ -1,4 +1,4 @@
-> [**Wiki**](https://github.com/scoala-online/main/wiki) ▸ **Service Layer Interface**
+> [**Wiki**](https://github.com/scoala-online/main/wiki) ▸ REST Api ▸ **Service Layer Interface**
 
 **The Service Layer interface** is used as a template that enforces the implementation of common methods in service classes.
 
