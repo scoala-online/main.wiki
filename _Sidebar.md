@@ -11,6 +11,7 @@
 ## Endpoints
 
 - [Placeholder](https://github.com/scoala-online/main/wiki/Placeholder)
+- [ServiceInterface](https://github.com/scoala-online/main/wiki/Service-Layer-interface)
 
 ## Custom Components
 
