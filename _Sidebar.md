@@ -6,12 +6,15 @@
 
 ## Conventions
 
-- [Comments](https://github.com/scoala-online/main/wiki/Placeholder)
+1. ### Global
+  - [Comments](https://github.com/scoala-online/main/wiki/Placeholder)
+2. ### REST API
+  - [Service Layer Interface](https://github.com/scoala-online/main/wiki/Service-Layer-interface)
+3. ### E-Learning App
 
 ## Endpoints
 
 - [Placeholder](https://github.com/scoala-online/main/wiki/Placeholder)
-- [ServiceInterface](https://github.com/scoala-online/main/wiki/Service-Layer-interface)
 
 ## Custom Components
 
