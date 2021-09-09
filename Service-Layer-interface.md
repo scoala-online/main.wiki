@@ -9,7 +9,7 @@ The interface is named **ServiceInterface** and it is located in the service pac
 
 The interface contains the following methods:
 * `List<T> getAll()`
-* `T getOneById( Long id );`
+* `Optional<T> getOneById( Long id );`
 * `T add( T entry );`
 * `T update( Long id, T object);`
 * `void delete( Long id );`
