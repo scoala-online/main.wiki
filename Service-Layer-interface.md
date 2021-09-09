@@ -37,7 +37,7 @@ public class StudentService implements ServiceInterface<Student> {
     public List<Student> getAll(){
          ...
     }
-    public Student getOneById( Long id ){
+    public Otional<Student> getOneById( Long id ){
          ...
     }
     public Student add( Student entry ){
