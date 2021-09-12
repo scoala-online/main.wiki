@@ -64,20 +64,10 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 > Adds an ***entry*** composed in the body as a lecture material.
 > If the document attribute is null or empty, it will return an error.
 
-### Parameters
-
-|**Parameter**|**Description**|
-|-|-|
-|`entry`|The new `entry` that will be added to the database .|
-
-#### Path Parameters
-
-#### Query Parameters
-
 ### Sample Response
 
 ***Status code***: `201`\
-***Body***:
+***Request Body***:
 ```json
 {
     "document": "Math_for_Vth_grade.pdf"
@@ -91,7 +81,7 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 }
 ```
 ***Status code***: `400`\
-***Body***:
+***Request Body***:
 ```json
     "document":""
 ```
@@ -106,21 +96,14 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 > Sends an entity at the specified ***id*** with the lecture material ***entry*** that has been updated.
 ### Parameters
 
-|**Parameter**|**Description**|
-|-|-|
-|`entry`|The modified `entry` that will be updated in the database .|
-#### Path Parameters
-
 |**Path Parameter**|**Description**|
 |-|-|
 |`:id`|The `id` of the lecture material entry.|
 
-#### Query Parameters
-
 ### Sample Response
 
 ***Status code***: `200`\
-***Body***:
+***Request Body***:
 ```json
 {
   "title": "Grammar_exercices_for_highschool.pdf",
@@ -135,7 +118,7 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ```
 
 ***Status code***: `404`\
-***Body***:
+***Request Body***:
 ```json
 {
     "title": "Grammar_exercices_for_highschool.pdf"   
@@ -170,8 +153,6 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 |**Path Parameter**|**Description**|
 |-|-|
 |`:id`|The `id` of the lecture material entry.|
-
-#### Query Parameters
 
 ### Sample Response
 
