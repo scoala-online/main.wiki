@@ -17,6 +17,7 @@
 ## Endpoints
 
 - [Placeholder](https://github.com/scoala-online/main/wiki/Placeholder)
+- [Lecture Material](https://github.com/scoala-online/main/wiki/Lecture-Material-Endpoint)
 
 ## Custom Components
 
