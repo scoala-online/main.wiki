@@ -5,7 +5,7 @@
 Contains data of all lecture materials available on our e-learning platform.
 
 The Lecture Material endpoint is a representation of the lecture documents added to the application. The endpoint's
-purpose is to facilitate accessing creating updating and deleting these files.
+purpose is to facilitate accessing, creating, updating and deleting these files.
 
 
 ## Endpoints
