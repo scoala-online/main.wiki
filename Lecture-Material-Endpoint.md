@@ -96,6 +96,7 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 > Sends an entity at the specified ***id*** with the lecture material ***entry*** that has been updated.
 ### Parameters
 
+#### Path Parameters
 |**Path Parameter**|**Description**|
 |-|-|
 |`:id`|The `id` of the lecture material entry.|
