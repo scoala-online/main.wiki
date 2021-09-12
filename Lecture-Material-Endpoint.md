@@ -13,10 +13,6 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ### `GET` ***/lecture-materials/***
 > Retrieves all of the available lecture materials.
 
-### Parameters
-
-#### Query Parameters
-
 ### Sample Response
 
 ***Status code***: `200`\
