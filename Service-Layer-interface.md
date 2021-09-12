@@ -9,7 +9,7 @@ The interface is named **ServiceInterface** and it is located in the service pac
 
 The interface contains the following methods:
 * `List<T> getAll()`
-* `Optional<T> getOneById( String id );`
+* `T getOneById( String id );`
 * `T add( T entry );`
 * `T update( String id, T object);`
 * `void delete( String id );`
@@ -37,7 +37,7 @@ public class StudentService implements ServiceInterface<Student> {
     public List<Student> getAll(){
          ...
     }
-    public Optional<Student> getOneById( String id ){
+    public Student getOneById( String id ){
          ...
     }
     public Student add( Student entry ){
