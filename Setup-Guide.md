@@ -59,7 +59,12 @@ Additionally, you have to remove any leftover files in **AppData/Roaming/** and 
 2. Run `npm install`
   > This will install all the dependencies of the project
 
-3. The apps now can be ran ( *served* ) by running these commands:
+3. Set up your environment variables.
+  > Create your `.env` files for our applications.
+  >> Ask [this guy](https://github.com/CristiPV) for the values that you need.
+  > For more information, visit the [Environments Wiki](https://github.com/scoala-online/main/wiki/Environments) page.
+
+4. The apps now can be ran ( *served* ) by running these commands:
 ```
 nx serve java-api
 nx serve react-app
