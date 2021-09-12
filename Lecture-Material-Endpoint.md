@@ -74,7 +74,7 @@ purpose is to facilitate accessing creating updating and deleting these files.
 
 |**Parameter**|**Description**|
 |-|-|
-|`:entry`|The new `entry` that will be added to the database .|
+|`entry`|The new `entry` that will be added to the database .|
 
 #### Path Parameters
 
@@ -114,7 +114,7 @@ purpose is to facilitate accessing creating updating and deleting these files.
 
 |**Parameter**|**Description**|
 |-|-|
-|`:entry`|The modified `entry` that will be updated in the database .|
+|`entry`|The modified `entry` that will be updated in the database .|
 #### Path Parameters
 
 |**Path Parameter**|**Description**|
