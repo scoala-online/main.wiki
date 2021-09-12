@@ -16,7 +16,6 @@
 
 ## Endpoints
 
-- [Placeholder](https://github.com/scoala-online/main/wiki/Placeholder)
 - [Lecture Material](https://github.com/scoala-online/main/wiki/Lecture-Material-Endpoint)
 
 ## Custom Components
@@ -34,4 +33,5 @@
  - [Git CZ](https://www.npmjs.com/package/git-cz)
 2. ### REST API
   - [Spring Dotenv](https://github.com/paulschwarz/spring-dotenv)
+  - [Spring Data Neo4J](https://github.com/spring-projects/spring-data-neo4j)
 3. ### E-Learning App
