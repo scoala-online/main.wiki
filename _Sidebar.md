@@ -17,6 +17,7 @@
 ## Endpoints
 
 - [Lecture Material](https://github.com/scoala-online/main/wiki/Lecture-Material-Endpoint)
+- [Subject](https://github.com/scoala-online/main/wiki/Subject-Endpoint)
 
 ## Custom Components
 
