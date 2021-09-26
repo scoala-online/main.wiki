@@ -21,11 +21,11 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 [
   {
     "id": "cc327880f-9252-444b-94c2-b3b28c006",
-    "document": "Vectors and Spaces",
+    "title": "Vectors and Spaces",
   },
   {
     "id": "b3b28c006-8883-9252-914a-cc327880f",
-    "document": "Foundations of American Democracy",
+    "title": "Foundations of American Democracy",
   },
 ]
 ```
@@ -48,7 +48,7 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ```json
 {
   "id": "b3b28c006-8883-9252-914a-cc327880f",
-  "document": "Civil liberties and civil rights",
+  "title": "Civil liberties and civil rights",
 }
 ```
 
@@ -70,20 +70,20 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ***Request Body***:
 ```json
 {
-    "document": "Adding decimals"
+    "title": "Adding decimals"
 }
 ```
 ***Response Body***:
 ```json
 {
     "id": "61112f24-c44b-455a-9xxa-01ff2af1xx01",
-    "document": "Adding decimals"
+    "title": "Adding decimals"
 }
 ```
 ***Status code***: `400`\
 ***Request Body***:
 ```json
-    "document":""
+    "title":""
 ```
 ***Response Body***:
 ```json
@@ -135,7 +135,7 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ***Status code***: `400`\
 ***Body***:
 ```json
-    "document":""
+    "title":""
 ```
 ***Response Body***:
 ```json
