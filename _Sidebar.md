@@ -17,6 +17,7 @@
 ## Endpoints
 
 - [Lecture Material](https://github.com/scoala-online/main/wiki/Lecture-Material-Endpoint)
+- [Lecture](https://github.com/scoala-online/main/wiki/Lecture-Endpoint)
 - [Subject](https://github.com/scoala-online/main/wiki/Subject-Endpoint)
 - [Grade](https://github.com/scoala-online/main/wiki/Grade-Endpoint)
 
