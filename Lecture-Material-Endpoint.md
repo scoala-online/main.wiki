@@ -107,14 +107,14 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ***Request Body***:
 ```json
 {
-  "title": "Grammar_exercices_for_highschool.pdf",
+  "document": "Grammar_exercices_for_highschool.pdf",
 }
 ```
 ***Response Body***:
 ```json
 {
     "id": "3b28c006-8883-9252-914a-cc327880f",
-    "title": "Grammar_exercices_for_highschool.pdf"
+    "document": "Grammar_exercices_for_highschool.pdf"
 }
 ```
 
@@ -122,7 +122,7 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ***Request Body***:
 ```json
 {
-    "title": "Grammar_exercices_for_highschool.pdf"   
+    "document": "Grammar_exercices_for_highschool.pdf"   
 }
 ```
 ***Response Body***:
