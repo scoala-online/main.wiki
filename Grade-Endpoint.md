@@ -60,7 +60,7 @@ The Grade endpoint is a representation of the grades added to the application.
 ---
 ### `POST` ***/grades/***
 > Adds an ***entry*** composed in the body as a grade.
-> If the value attribute is null or less than 0, it will return an error.
+> If the value attribute is null or not within these values: `1` to `12`, it will return an error.
 
 ### Sample Response
 
