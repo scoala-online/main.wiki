@@ -137,7 +137,9 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ***Status code***: `400`\
 ***Body***:
 ```json
+{
     "title":""
+}
 ```
 ***Response Body***:
 ```json
