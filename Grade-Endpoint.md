@@ -68,20 +68,20 @@ The Grade endpoint is a representation of the grades added to the application.
 ***Request Body***:
 ```json
 {
-    "grade": 5
+    "value": 5
 }
 ```
 ***Response Body***:
 ```json
 {
     "id": "61112f24-c44b-455a-9xxa-01ff2af1xx01",
-    "grade": 5
+    "value": 5
 }
 ```
 ***Status code***: `400`\
 ***Request Body***:
 ```json
-    "grade": -1
+    "value": -1
 ```
 ***Response Body***:
 ```json
@@ -112,7 +112,7 @@ The Grade endpoint is a representation of the grades added to the application.
 ```json
 {
     "id": "3b28c006-8883-9252-914a-cc327880f",
-    "grade": 10
+    "value": 10
 }
 ```
 
@@ -133,7 +133,9 @@ The Grade endpoint is a representation of the grades added to the application.
 ***Status code***: `400`\
 ***Body***:
 ```json
-    "grade": -1
+{
+    "value": -1
+}
 ```
 ***Response Body***:
 ```json
