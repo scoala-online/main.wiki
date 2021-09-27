@@ -83,7 +83,9 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ***Status code***: `400`\
 ***Request Body***:
 ```json
+{
     "title":""
+}
 ```
 ***Response Body***:
 ```json
