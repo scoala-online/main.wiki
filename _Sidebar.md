@@ -20,6 +20,7 @@
 - [Lecture](https://github.com/scoala-online/main/wiki/Lecture-Endpoint)
 - [Subject](https://github.com/scoala-online/main/wiki/Subject-Endpoint)
 - [Grade](https://github.com/scoala-online/main/wiki/Grade-Endpoint)
+- [User](https://github.com/scoala-online/main/wiki/User-Endpoint)
 
 ## Custom Components
 
