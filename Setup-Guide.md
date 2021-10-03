@@ -3,6 +3,7 @@
 # Project Setup
 
 This file will explain the process of setting up the tools needed for using the project and for creating other projects like this.
+> Policy thing.
 
 ## Prerequisites
 
