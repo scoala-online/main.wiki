@@ -68,6 +68,6 @@ Additionally, you have to remove any leftover files in **AppData/Roaming/** and 
 4. The apps now can be ran ( *served* ) by running these commands:
 ```
 nx serve java-api
-nx serve react-app
+nx serve e-learning-app
 ```
 
