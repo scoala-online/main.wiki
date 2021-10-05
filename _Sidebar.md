@@ -21,6 +21,8 @@
 - [Subject](https://github.com/scoala-online/main/wiki/Subject-Endpoint)
 - [Grade](https://github.com/scoala-online/main/wiki/Grade-Endpoint)
 - [User](https://github.com/scoala-online/main/wiki/User-Endpoint)
+- [Role](https://github.com/scoala-online/main/wiki/Role-Endpoint)
+
 
 ## Custom Components
 
