@@ -484,6 +484,22 @@ purpose is to facilitate accessing, creating, updating and deleting these resour
 }
 ```
 
+***Status code***: `404`\
+***Request Body***:
+```json
+{
+    "name": "Bob",
+    "username": "bob@example.com",
+    "password": "thisIsNotASafePassword"
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Not Found",
+}
+```
+
 ***Status code***: `400`\
 ***Request Body***:
 ```json
