@@ -9,6 +9,7 @@
 
 1. ### General
  - [Comments](https://github.com/scoala-online/main/wiki/Placeholder)
+ - [Reporting a bug](https://github.com/scoala-online/main/wiki/Reporting-a-bug)
  - [Environments](https://github.com/scoala-online/main/wiki/Environments)
 2. ### REST API
  - [Service Layer Interface](https://github.com/scoala-online/main/wiki/Service-Layer-interface)
