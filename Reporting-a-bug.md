@@ -14,6 +14,7 @@ If there is no issue covering your **bug**, then follow these steps:
    * **Potential fixes** -> write what you think would be a correct approach to solve this issue.
 4. Assign the label of `Bug 🐜`.
 5. Assign the correct project.
+6. Submit the issue.
 
 ## Bug Report Template
 
