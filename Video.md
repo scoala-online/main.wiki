@@ -30,8 +30,8 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ]
 ```
 ---
-### `GET` ***/subjects/:id***
-> Retrieves the subject with the provided ***id***.
+### `GET` ***/videos/:id***
+> Retrieves the video with the provided ***id***.
 
 ### Parameters
 
@@ -39,7 +39,7 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 
 |**Path Parameter**|**Description**|
 |-|-|
-|`:id`|The `id` of the subject entry.|
+|`:id`|The `id` of the video entry.|
 
 ### Sample Response
 
@@ -60,8 +60,8 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 }
 ```
 ---
-### `POST` ***/subjects/***
-> Adds an ***entry*** composed in the body as a subject.
+### `POST` ***/videos/***
+> Adds an ***entry*** composed in the body as a video.
 > If the value attribute is null or empty, it will return an error.
 
 ### Sample Response
@@ -94,14 +94,14 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 }
 ```
 ---
-### `PATCH` ***/subjects/:id***
-> Sends an entity at the specified ***id*** with the subject ***entry*** that has been updated.
+### `PATCH` ***/videos/:id***
+> Sends an entity at the specified ***id*** with the video ***entry*** that has been updated.
 ### Parameters
 
 #### Path Parameters
 |**Path Parameter**|**Description**|
 |-|-|
-|`:id`|The `id` of the subject entry.|
+|`:id`|The `id` of the video entry.|
 
 ### Sample Response
 
@@ -146,8 +146,8 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 }
 ```
 ---
-### DELETE ***/subjects/:id***
-> Deletes the subject with the provided ***id***.
+### DELETE ***/videos/:id***
+> Deletes the video with the provided ***id***.
 
 ### Parameters
 
@@ -155,7 +155,7 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 
 |**Path Parameter**|**Description**|
 |-|-|
-|`:id`|The `id` of the subject entry.|
+|`:id`|The `id` of the video entry.|
 
 ### Sample Response
 
