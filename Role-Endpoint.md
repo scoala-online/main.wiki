@@ -47,7 +47,7 @@ purpose is to facilitate accessing, creating, updating and deleting these resour
 ```json
 {
     "id": "662d426a-cfb9-4f9e-ac50-ae719194257d",
-    "name": "ROLE_STUDENT"
+    "name": "ROLE_NAME"
 }
 ```
 
