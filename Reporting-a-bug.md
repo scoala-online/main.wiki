@@ -12,7 +12,7 @@ If there is no issue covering your **bug**, then follow these steps:
    * **Intended Behaviour** -> write what you think the intended course of action would be;
    * **How to reproduce the bug** -> provide a detailed list of steps needed in order to reproduce what you are experiencing;
    * **Potential fixes** -> write what you think would be a correct approach to solve this issue.
-4. Assign the label of `Bug`.
+4. Assign the label of `Bug 🐜`.
 5. Assign the correct project.
 
 ## Bug Report Template
