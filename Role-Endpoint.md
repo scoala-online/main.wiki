@@ -27,8 +27,7 @@ purpose is to facilitate accessing, creating, updating and deleting these resour
     }
 ]
 ```
-
-
+---
 ### `GET` ***/roles/:id***
 > Retrieves the entry with the provided id
 
@@ -59,9 +58,7 @@ purpose is to facilitate accessing, creating, updating and deleting these resour
 }
 
 ```
-
-
-
+---
 ### `POST` ***/roles/***
 > Creates a new entry
 ### Sample response
@@ -103,9 +100,7 @@ purpose is to facilitate accessing, creating, updating and deleting these resour
 }
 
 ```
-
-
-
+---
 ### `PATCH` ***/roles/:id***
 > Edits the entry with the provided id
 
@@ -174,11 +169,7 @@ purpose is to facilitate accessing, creating, updating and deleting these resour
 }
 
 ```
-
-
-
-
-
+---
 ### `DELETE` ***/roles/:id***
 > Deletes the entry with the provided id
 ### Parameters
