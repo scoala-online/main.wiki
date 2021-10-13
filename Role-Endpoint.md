@@ -19,15 +19,11 @@ purpose is to facilitate accessing, creating, updating and deleting these resour
 [
     {
         "id": "662d426a-cfb9-4f9e-ac50-ae719194257d",
-        "name": "ROLE_STUDENT"
+        "name": "ROLE_EXAMPLE"
     },
     {
         "id": "7b1d518c-8106-41e4-800f-fb14c38671f6",
-        "name": "ROLE_TEACHER"
-    },
-    {
-        "id": "32ddf1f6-7e0c-4984-820e-9b008876c0ed",
-        "name": "ROLE_ADMIN"
+        "name": "ROLE_NAME"
     }
 ]
 ```
