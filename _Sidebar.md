@@ -3,6 +3,7 @@
 - [Home](https://github.com/scoala-online/main/wiki/)
 - [Setup Guide](https://github.com/scoala-online/main/wiki/Setup-Guide)
 - [Managing the Wiki](https://github.com/scoala-online/main/wiki/Managing-the-Wiki)
+- [Reporting a Bug](https://github.com/scoala-online/main/wiki/Reporting-a-Bug)
 - [Endpoint Documentation Template](https://github.com/scoala-online/main/wiki/Endpoint-Documentation-Template)
 
 ## Conventions
