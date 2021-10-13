@@ -23,6 +23,7 @@
 - [Grade](https://github.com/scoala-online/main/wiki/Grade-Endpoint)
 - [User](https://github.com/scoala-online/main/wiki/User-Endpoint)
 - [Role](https://github.com/scoala-online/main/wiki/Role-Endpoint)
+- [Video](https://github.com/scoala-online/main/wiki/Video-Endpoint)
 
 
 ## Custom Components
