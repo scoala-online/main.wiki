@@ -231,6 +231,19 @@ purpose is to facilitate accessing, creating, updating and deleting these resour
 ***Request Body***:
 ```json
 {
+    "username": "already.used@username.com",
+}
+```
+***Response Body***:
+```json
+{
+    "error": "POST: Username already used",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
     "username": "",
 }
 ```
