@@ -21,13 +21,13 @@ If there is no issue covering your **bug**, then follow these steps:
 ### Bug Description
 `A verbose description of the bug...`
 
-### *Example*
+## *Example*
 *When creating a *user* via the ***POST*** method on `/users/` endpoint, all the *roles* provided in the body's list are being overwritten.*
 
 ### Intended Behavior
 `What should happen instead...`
 
-### *Example*
+## *Example*
 *When a new *user*, is being created, it should only use the valid *roles* from the provided list without overwriting their values and ignoring the invalid ones.*
 
 ### How to reproduce the bug
@@ -37,7 +37,7 @@ If there is no issue covering your **bug**, then follow these steps:
 etc...
 > ***Note***: It would be useful if you included pictures as well.
 
-### *Example*
+## *Example*
 *1. Create a ***POST*** request on `/users/`.*\
 *2. Provide a *role* using only its ID ( without specifying the name ).*\
 *3. It will overwrite the actual *role* to the one provided in the list, thus changing its *name* property to **null**.*
@@ -45,5 +45,5 @@ etc...
 ### Potential Fixes
 `Ideas on what could be implemented to solve the issue.`
 
-### *Example*
+## *Example*
 *When creating the user, it would be possible to check for the existence of each *role* by *id* ( ignoring the value received as the *name* ), retrieve all of the existing *roles* in a list, and assign this newly created list to the *user* entry we are about to make.*
