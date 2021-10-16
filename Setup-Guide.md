@@ -3,7 +3,7 @@
 # Project Setup
 
 This file will explain the process of setting up the tools needed for using the project and for creating other projects like this.
-> Policy thing.
+> ***NOTE***: In case you use PowerShell and cannot execute any of these commands, you might have to set your terminal's *execution policy* to `RemoteSigned` or `Unrestricted`, as described [here](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.1), by using this command: `Set-ExecutionPolicy Unrestricted -Scope LocalMachine`.
 
 ## Prerequisites
 
