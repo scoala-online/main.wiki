@@ -178,7 +178,7 @@ purpose is to facilitate accessing, creating, updating and deleting these resour
 ```
 ---
 ### `POST` ***/users/***
-> Adds an ***entry*** composed in the body as an user.
+> Adds an ***entry*** composed in the body as a user.
 >
 > If the name, username or roles attribute is null or empty, it will return an error. The password attribute needs to be at least 8 characters and contain at least one small letter, one capital letter, one number and one special character.
 
@@ -455,7 +455,45 @@ purpose is to facilitate accessing, creating, updating and deleting these resour
 }
 ```
 ---
-### `PATCH` ***/user/:id***
+### `POST ***/users/login***`
+> Logs an already existing user into the application.
+>
+> If the credentials are incorrect, it will return an error.
+
+### Sample Response
+
+***Status code***: `200`\
+***Request Body***:
+```json
+{
+   "username": "user@example.com",
+   "password": "pass"
+}
+```
+***Response Body***:
+```json
+{
+    "access_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjcmlzdGkudmFsZW50aW4yOUBnbWFpbC5jb20iLCJyb2xlcyI6WyJST0xFX0FETUlOIiwiUk9MRV9TVFVERU5UIl0sImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6NTAwMC91c2Vycy9sb2dpbiIsImV4cCI6MTYzNDYyNTgzN30.U7YobbN9PHBfGxSELKHftPUpiyRhbvEHnml8rLT1wWw",
+    "refresh_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjcmlzdGkudmFsZW50aW4yOUBnbWFpbC5jb20iLCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjUwMDAvdXNlcnMvbG9naW4iLCJleHAiOjE2MzQ2MjU4Mzd9.D0ZjbZ8X7kfWHpzKM7VINQrwXX5--kF8KE4kB99_iW4"
+}
+```
+
+***Status code***: `403`\
+***Request Body***:
+```json
+{
+   "username": "not@existing.com",
+   "password": "incorrectPass"
+}
+```
+***Response Body***:
+```json
+{
+    "error_message": "Bad credentials"
+}
+```
+---
+### `PATCH` ***/users/:id***
 > Sends an entity at the specified ***id*** with the user ***entry*** that has been updated.
 ### Parameters
 
