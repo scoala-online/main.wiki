@@ -455,7 +455,7 @@ purpose is to facilitate accessing, creating, updating and deleting these resour
 }
 ```
 ---
-### `POST ***/users/login***`
+### `POST` ***/users/login***
 > Logs an already existing user into the application.
 >
 > If the credentials are incorrect, it will return an error.
