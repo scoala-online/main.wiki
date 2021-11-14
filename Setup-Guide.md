@@ -29,8 +29,8 @@ Additionally, you have to remove any leftover files in **AppData/Roaming/** and 
 > We are developing using the current [**LTS**](https://nodejs.org/en/) ( *Long Term Support* ) version. 
 >> **NVM** can be found __[here](https://github.com/coreybutler/nvm-windows)__ ( or __[here](https://github.com/nvm-sh/nvm)__, if you are using Linux/Mac )
 - Now, for installing **Node** you need to open your terminal of choice as **Administrator**
-  - Run `nvm install 14.17.5` ( *Current Node LTS* )
-  - Run `nvm use 14.17.5`
+  - Run `nvm install 16.13.0` ( *Current Node LTS* )
+  - Run `nvm use 16.13.0`
 
 ### NPM
 
