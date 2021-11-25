@@ -78,6 +78,7 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ```json
 {
     "error": "Not Found",
+    "message": "GET: Video Not Found",
 }
 ```
 ---
