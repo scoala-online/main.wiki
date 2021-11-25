@@ -19,14 +19,28 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ***Body***:
 ```json
 [
-  {
-    "id": "cc327880f-9252-444b-94c2-b3b28c006",
-    "value": "English_Literature",
-  },
-  {
-    "id": "b3b28c006-8883-9252-914a-cc327880f",
-    "value": "Calculus",
-  },
+    {
+        "id": "da2a46ee-3332-4c30-aa32-c07c7130123c",
+        "videoURL": "videoURL12",
+        "videoTitle": "videoTitle12",
+        "videoLength": "PT1M30S",
+        "teacherURL": "teacherURL12",
+        "teacherImageURL": "teacherImageURL13",
+        "transcript": "transcript12",
+        "summary": "summary12",
+        "thumbnail": "thumbnail12"
+    },
+    {
+        "id": "ae36de66-763a-4a1c-989c-662ea8086cb9",
+        "videoURL": "videoURL10",
+        "videoTitle": "videoTitle10",
+        "videoLength": "PT1M30S",
+        "teacherURL": "teacherURL10",
+        "teacherImageURL": "teacherImageURL13",
+        "transcript": "transcript12",
+        "summary": "summary12",
+        "thumbnail": "thumbnail12"
+    }
 ]
 ```
 ---
@@ -47,8 +61,15 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ***Body***:
 ```json
 {
-  "id": "b3b28c006-8883-9252-914a-cc327880f",
-  "value": "Programming",
+    "id": "da2a46ee-3332-4c30-aa32-c07c7130123c",
+    "videoURL": "videoURL12",
+    "videoTitle": "videoTitle12",
+    "videoLength": "PT1M30S",
+    "teacherURL": "teacherURL12",
+    "teacherImageURL": "teacherImageURL13",
+    "transcript": "transcript12",
+    "summary": "summary12",
+    "thumbnail": "thumbnail12"
 }
 ```
 
@@ -70,27 +91,154 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ***Request Body***:
 ```json
 {
-    "value": "Geography"
+    "videoURL": "videoURL12",
+    "videoTitle": "videoTitle12",
+    "videoLength": 30,
+    "teacherURL": "teacherURL12",
+    "teacherImageURL": "teacherImageURL13",
+    "transcript": "transcript12",
+    "summary": "summary12",
+    "thumbnail": "thumbnail12"
 }
 ```
 ***Response Body***:
 ```json
 {
-    "id": "61112f24-c44b-455a-9xxa-01ff2af1xx01",
-    "value": "Geography"
+    "id": "4d357bac-ead4-43d5-a867-926e584f137c",
+    "videoURL": "videoURL12",
+    "videoTitle": "videoTitle12",
+    "videoLength": "PT1M30S",
+    "teacherURL": "teacherURL12",
+    "teacherImageURL": "teacherImageURL13",
+    "transcript": "transcript12",
+    "summary": "summary12",
+    "thumbnail": "thumbnail12"
 }
 ```
 ***Status code***: `400`\
 ***Request Body***:
 ```json
 {
-    "value":""
+    "videoURL":""
 }
 ```
 ***Response Body***:
 ```json
 {
     "error": "Bad Request",
+    "message": "POST: Video invalid video URL.",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "videoTitle":""
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "POST: Video invalid title.",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "videoLength":""
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "POST: Video invalid length",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "videoLength":-1
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "POST: Video invalid length",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "videoLength":0
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "POST: Video invalid length",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "teacherURL":""
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "POST: Video invalid teacher URL",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "transcript":""
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "POST: Video invalid transcript",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "summary":""
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "POST: Video invalid summary",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "thumbnail":""
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "POST: Video invalid thumbnail",
 }
 ```
 ---
@@ -109,14 +257,28 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ***Request Body***:
 ```json
 {
-  "value": "Biology",
+    "videoURL": "videoURL17",
+    "videoTitle": "videoTitle12",
+    "videoLength": 30,
+    "teacherURL": "teacherURL12",
+    "teacherImageURL": "teacherImageURL13",
+    "transcript": "transcript12",
+    "summary": "summary12",
+    "thumbnail": "thumbnail12"
 }
 ```
 ***Response Body***:
 ```json
 {
-    "id": "3b28c006-8883-9252-914a-cc327880f",
-    "value": "Biology"
+    "id": "4a7f4336-e674-4f5b-8bd1-b4228f2fcab4",
+    "videoURL": "videoURL17",
+    "videoTitle": "videoTitle12",
+    "videoLength": "PT30S",
+    "teacherURL": "teacherURL12",
+    "teacherImageURL": "teacherImageURL13",
+    "transcript": "transcript12",
+    "summary": "summary12",
+    "thumbnail": "thumbnail12"
 }
 ```
 
@@ -124,25 +286,148 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ***Request Body***:
 ```json
 {
-    "value": "Biology2"   
+    "videoURL": "videoURL17",
+    "videoTitle": "videoTitle12",
+    "videoLength": "PT30S",
+    "teacherURL": "teacherURL12",
+    "teacherImageURL": "teacherImageURL13",
+    "transcript": "transcript12",
+    "summary": "summary12",
+    "thumbnail": "thumbnail12"
 }
 ```
 ***Response Body***:
 ```json
 {
     "error": "Not Found",
+    "message": "PATCH: Video Not Found",
 }
 ```
 
 ***Status code***: `400`\
-***Body***:
+***Request Body***:
 ```json
-    "value":""
+{
+    "videoURL":""
+}
 ```
 ***Response Body***:
 ```json
 {
     "error": "Bad Request",
+    "message": "PATCH: Video invalid video URL.",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "videoTitle":""
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "PATCH: Video invalid title.",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "videoLength":""
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "PATCH: Video invalid length",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "videoLength":-1
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "PATCH: Video invalid length",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "videoLength":0
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "PATCH: Video invalid length",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "teacherURL":""
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "PATCH: Video invalid teacher URL",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "transcript":""
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "PATCH: Video invalid transcript",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "summary":""
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "PATCH: Video invalid summary",
+}
+```
+***Status code***: `400`\
+***Request Body***:
+```json
+{
+    "thumbnail":""
+}
+```
+***Response Body***:
+```json
+{
+    "error": "Bad Request",
+    "message": "PATCH: Video invalid thumbnail",
 }
 ```
 ---
@@ -168,5 +453,6 @@ purpose is to facilitate accessing, creating, updating and deleting these files.
 ```json
 {
     "error": "Not Found",
+    "message": "DELETE: Video Not Found",
 }
 ```
